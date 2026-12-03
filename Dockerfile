@@ -1,4 +1,4 @@
-FROM linuxserver/librewolf:159.0-1-ls202
+FROM linuxserver/librewolf:161.0-1-ls210
 
 # Upstream starts Xvfb with a 15360x8640 screen, which pins ~600 MB for the
 # framebuffer alone and OOM-kills the desktop on Railway's 512 MB Trial plan.
